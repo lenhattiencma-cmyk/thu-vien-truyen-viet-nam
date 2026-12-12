@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Thư Viện Truyện Việt Nam</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #ffffff; /*nền*/
+        }
+        header {
+            background-color: #ffa500; /* Màu cam */
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+        nav {
+            background-color: #ffa500; /* Thanh menu màu cam */
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+        main {
+            max-width: 850px;
+            margin: 20px auto;
+            background: white;
+            padding: 20px;
+            border-radius: 5px;
+        }
+        /* Xếp các thẻ truyện nằm ngang */
+        .danh-sach {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+        }
+        .the-truyen {
+            border: 1px solid #ccc;
+            padding: 10px;
+            width: 220px;
+            text-align: center;
+        }
+        .the-truyen img {
+            width: 100%;
+            height: 260px;
+            object-fit: cover; /* Giúp ảnh tự căn vừa khung không bị méo */
+            background-color: #ddd;
+        }
+        /* Làm link Đọc ngay nhìn như nút bấm */
+        .nut-doc {
+            display: inline-block;
+            margin-top: 8px;
+            padding: 6px 14px;
+            background-color: #ffa500;
+            color: white;
+            text-decoration: none;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+        footer {
+            background-color: #2e7d32;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 1. Tiêu đề -->
+    <header>
+        <h1>THƯ VIỆN TRUYỆN VIỆT NAM</h1>
+        <p>Gìn giữ tinh hoa văn học nước nhà</p>
+    </header>
+
+    <!-- 2. Thanh điều hướng -->
+    <nav>
+        <a href="index.html">Trang chủ</a>
+        <a href="#danh-sach-truyen">Danh sách truyện</a>
+    </nav>
+
+    <!-- 3. Nội dung chính -->
+    <main>
+        <!-- Phần 1: Danh sách các tác phẩm -->
+        <section id="danh-sach-truyen">
+            <h2>Tác phẩm tiêu biểu</h2>
+            
+            <div class="danh-sach">
+                <!-- Truyện 1 -->
+                <div class="the-truyen">
+                    <img src="anh_dat_rung_phuong_nam.jpg" alt="Ảnh bìa Đất Rừng Phương Nam">
+                    <h3>Đất Rừng Phương Nam</h3>
+                    <p>Tác giả: Đoàn Giỏi</p>
+                    <a href="datrungphuongnam.html" class="nut-doc">Đọc ngay</a>
+                </div>
+
+                <!-- Truyện 2 -->
+                <div class="the-truyen">
+                    <img src="de_men_phieu_luu_ky__to_hoai.jpg" alt="Ảnh bìa Dế Mèn Phiêu Lưu Ký">
+                    <h3>Dế Mèn Phiêu Lưu Ký</h3>
+                    <p>Tác giả: Tô Hoài</p>
+                    <a href="demen.html" class="nut-doc">Đọc ngay</a>
+                </div>
+
+                <!-- Truyện 3 -->
+                <div class="the-truyen">
+                    <img src="13147425.jpg" alt="Ảnh bìa Tắt Đèn">
+                    <h3>Tắt Đèn</h3>
+                    <p>Tác giả: Ngô Tất Tố</p>
+                    <a href="tatden.html" class="nut-doc">Đọc ngay</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 4. Chân trang -->
+    <footer>
+        <p>Thư viện Truyện Việt Nam - Bài thực hành Tin học 12</p>
+    </footer>
+
+</body>
+</html>
